@@ -1,0 +1,29 @@
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Transformers and model optimization
+transformers>=4.35.0
+accelerate>=0.25.0
+peft>=0.7.0
+bitsandbytes>=0.41.0
+
+# YOLO detection
+ultralytics>=8.0.0
+
+# Gradio interface
+gradio>=4.0.0
+
+# Optional but recommended
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+safetensors>=0.4.0
